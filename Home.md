@@ -14,7 +14,7 @@
  <p>
 이를 통해 사용자가 본인의 정치적 신념을 정책을 근거로 둔 논리적인 선택이라는 정당화를 할 수 있게 해준다. <p>
 이렇게 본인의 정치적 신념을 논리적으로 이야기한다면 정치적 신념이 서로 다른 사람들이 서로 단순한 비난을 하는 경향을 줄일 수 있다고 생각한다. <p>
-이렇게 되면 정치적 소수파도 본인의 생각을 잘 밝힐 수 있게 될 것이고, 여론 조사의 신뢰도도 높아지게 될 것이다.
+서로 정치색이 다르다는 이유로 비난하지 않게 된다면, 정치적 소수파도 본인의 생각을 잘 밝힐 수 있게 될 것이고, 여론 조사의 신뢰도도 높아지게 될 것이다.
 
 ## Reference
 `The effect of speediness on personality questionnaires: an experiment on applicants within a job recruiting procedure`라는 논문을 참고했다.
